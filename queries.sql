@@ -22,3 +22,15 @@ WHERE NOT EXISTS (
   SELECT * FROM bookings WHERE bookings.event_id = events.id
 )
 ORDER BY events.id ASC;
+
+-- Query 3
+SELECT
+  events.id AS event_id,
+  title,
+  available_seats,
+  price
+FROM events
+WHERE date >= '2027-02-01 09:00:00+06'
+AND category = 'tech'
+AND available_seats >= 1
+ORDER BY events.date ASC, events.id ASC;
