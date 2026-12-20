@@ -121,8 +121,10 @@ First `WHERE bookings.status = 'confirmed'` removes the cancelled bookings. Then
 ---
 
 ## Viva Video
-<!-- Replace the text below with the public Google Drive or YouTube (unlisted or public) link -->
-ADD VIVA VIDEO LINK HERE
+- Question 1 Answer [Primary keys](https://drive.google.com/file/d/1CuQDdUeRDHJNoLPiRYE5xzSw0inAgR6D/view)
+- Question 2 Answer [Foreign keys](https://drive.google.com/file/d/1gWE1j1-zRazEEJ-3KZRHzzYsvKCCe693/view)
+- Question 3 Answer [Filtering - WHERE and HAVING](https://drive.google.com/file/d/1tuKfQlDBeFiEmGgWTESkzPSj4a_zdQon/view)
+- Question 4 Answer [Joins - INNER JOIN and LEFT JOIN](https://drive.google.com/file/d/18bx2LTH04iVADGuBVRu9dobDpmxlv2A8/view)
 
 ---
 
